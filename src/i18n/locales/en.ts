@@ -212,5 +212,9 @@ export const enTranslations: TranslationDictionary = {
     daysUnit: "days",
     dismiss: "Close announcement",
     registrationClosed: "Registration closed",
+    plcClosedTitle: "PLC track registration is closed",
+    plcClosedBody: "Registration closed on Fri, 20 Nov 2026 at 9:00 AM WIB. The registration form and this track's guidebooks are no longer available.",
+    guidebookUnavailable: "Guidebook unavailable",
+    guidebookClosedNote: "This track's guidebook is no longer available because registration has closed.",
   },
 };

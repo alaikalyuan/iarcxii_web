@@ -151,7 +151,7 @@ export default function PdfViewerModal() {
                       className="absolute left-0 mt-2 z-30 max-h-72 w-80 max-w-[calc(100vw-2rem)] sm:w-96 overflow-y-auto rounded-md border border-gold-500/30 bg-navy-950 p-2"
                     >
                       <div className="px-3 py-1.5 text-[11px] font-bold text-text-dim border-b border-navy-800 mb-1">
-                        Pilih Dokumen Guidebook (16 Dokumen)
+                        Pilih Dokumen Guidebook ({GUIDEBOOKS.length} Dokumen)
                       </div>
                       {GUIDEBOOKS.map((doc) => {
                         const isSelected = doc.id === activeDoc.id;

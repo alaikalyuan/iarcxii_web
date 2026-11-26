@@ -212,5 +212,9 @@ export const idTranslations: TranslationDictionary = {
     daysUnit: "hari",
     dismiss: "Tutup pengumuman",
     registrationClosed: "Pendaftaran ditutup",
+    plcClosedTitle: "Pendaftaran jalur PLC sudah ditutup",
+    plcClosedBody: "Pendaftaran ditutup pada Jumat, 20 Nov 2026, pukul 09.00 WIB. Formulir pendaftaran dan guidebook jalur ini tidak lagi tersedia.",
+    guidebookUnavailable: "Guidebook tidak tersedia",
+    guidebookClosedNote: "Guidebook jalur ini sudah tidak tersedia karena pendaftaran telah ditutup.",
   },
 };

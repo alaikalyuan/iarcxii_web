@@ -5,7 +5,7 @@ import Link from "next/link";
 import { X } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useDeadline } from "@/lib/useDeadline";
-import { PLC_REGISTRATION_DEADLINE } from "@/data/registrationDeadlines";
+import { CLOSED_TRACK_IDS, PLC_REGISTRATION_DEADLINE } from "@/data/registrationDeadlines";
 
 const DISMISS_KEY = `iarc-announcement-dismissed:plc:${PLC_REGISTRATION_DEADLINE}`;
 const HEIGHT_VAR = "--announce-h";
@@ -17,9 +17,9 @@ const pad = (n: number) => String(n).padStart(2, "0");
 export default function AnnouncementBanner() {
   const { t } = useLanguage();
   const a = t.announcement;
-  const { mounted, expired, days, hours, minutes, seconds } = useDeadline(
-    PLC_REGISTRATION_DEADLINE
-  );
+  const deadline = useDeadline(PLC_REGISTRATION_DEADLINE);
+  const { mounted, days, hours, minutes, seconds } = deadline;
+  const expired = CLOSED_TRACK_IDS.has("plc") || deadline.expired;
   const [dismissed, setDismissed] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 

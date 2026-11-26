@@ -389,7 +389,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             level: "SMA/SMK",
             teamRequirement: "Tepat 2 siswa aktif dari sekolah yang sama ditambah 1 guru pembimbing",
             guidebookDocId: "ac-plc-sma",
-            registrationUrl: "https://forms.gle/afKJEFp1dQvP7uaZ9",
+            registrationUrl: "",
             fees: {
               batch1: "Rp 135.000",
               batch2: "Rp 165.000",
@@ -451,7 +451,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             level: "Mahasiswa",
             teamRequirement: "Tepat 2 mahasiswa aktif (D3/D4/S1) dari perguruan tinggi yang sama ditambah 1 dosen pembimbing",
             guidebookDocId: "ac-plc-mahasiswa",
-            registrationUrl: "https://forms.gle/afKJEFp1dQvP7uaZ9",
+            registrationUrl: "",
             fees: {
               batch1: "Rp 175.000",
               batch2: "Rp 200.000",

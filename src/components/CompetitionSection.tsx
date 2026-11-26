@@ -5,6 +5,7 @@ import Link from "next/link";
 import { getCompetitions } from "@/data/competitions";
 import { EducationLevel } from "@/types";
 import { getDivisionTheme } from "@/data/divisionThemes";
+import { CLOSED_TRACK_IDS } from "@/data/registrationDeadlines";
 import DecorativeBackground from "./DecorativeBackground";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -126,24 +127,42 @@ export default function CompetitionSection() {
                           </Link>
                         </li>
                         <li>
-                          <Link
-                            href="/competition/automation-challenge/plc"
-                            className="group/track block py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400"
-                          >
-                            <span className="flex flex-wrap items-baseline justify-between gap-x-3">
-                              <span className="text-sm font-bold text-text-main transition-colors group-hover/track:text-purple-400">
-                                PLC (Industrial)
+                          {CLOSED_TRACK_IDS.has("plc") ? (
+                            <div className="py-3">
+                              <span className="flex flex-wrap items-baseline justify-between gap-x-3">
+                                <span className="text-sm font-bold text-text-dim">
+                                  PLC (Industrial) {id ? "(Ditutup)" : "(Closed)"}
+                                </span>
+                                <span className="text-xs font-semibold text-text-dim">
+                                  {id ? "2 jenjang" : "2 categories"}
+                                </span>
                               </span>
-                              <span className={`text-xs font-semibold ${theme.text}`}>
-                                {id ? "2 jenjang" : "2 categories"}
+                              <span className="mt-1 block text-xs leading-relaxed text-text-dim">
+                                {id
+                                  ? "Pendaftaran jalur ini sudah ditutup."
+                                  : "Registration for this track has closed."}
                               </span>
-                            </span>
-                            <span className="mt-1 block text-xs leading-relaxed text-text-soft">
-                              {id
-                                ? "Ladder diagram Omron CP2E-N & Haiwell SCADA HMI."
-                                : "Omron CP2E-N ladder diagram & Haiwell SCADA HMI."}
-                            </span>
-                          </Link>
+                            </div>
+                          ) : (
+                            <Link
+                              href="/competition/automation-challenge/plc"
+                              className="group/track block py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400"
+                            >
+                              <span className="flex flex-wrap items-baseline justify-between gap-x-3">
+                                <span className="text-sm font-bold text-text-main transition-colors group-hover/track:text-purple-400">
+                                  PLC (Industrial)
+                                </span>
+                                <span className={`text-xs font-semibold ${theme.text}`}>
+                                  {id ? "2 jenjang" : "2 categories"}
+                                </span>
+                              </span>
+                              <span className="mt-1 block text-xs leading-relaxed text-text-soft">
+                                {id
+                                  ? "Ladder diagram Omron CP2E-N & Haiwell SCADA HMI."
+                                  : "Omron CP2E-N ladder diagram & Haiwell SCADA HMI."}
+                              </span>
+                            </Link>
+                          )}
                         </li>
                       </ul>
                     </div>
@@ -210,12 +229,22 @@ export default function CompetitionSection() {
                       >
                         {id ? "Halaman Jalur IoT" : "IoT Track Details"}
                       </Link>
-                      <Link
-                        href="/competition/automation-challenge/plc"
-                        className={`${buttonBase} border border-purple-500/50 text-purple-300 hover:bg-purple-500/10`}
-                      >
-                        {id ? "Halaman Jalur PLC" : "PLC Track Details"}
-                      </Link>
+                      {CLOSED_TRACK_IDS.has("plc") ? (
+                        <button
+                          type="button"
+                          disabled
+                          className={`${buttonBase} cursor-not-allowed border border-navy-600 bg-navy-800 text-text-dim`}
+                        >
+                          {id ? "Halaman Jalur PLC (Ditutup)" : "PLC Track Details (Closed)"}
+                        </button>
+                      ) : (
+                        <Link
+                          href="/competition/automation-challenge/plc"
+                          className={`${buttonBase} border border-purple-500/50 text-purple-300 hover:bg-purple-500/10`}
+                        >
+                          {id ? "Halaman Jalur PLC" : "PLC Track Details"}
+                        </Link>
+                      )}
                     </div>
                   ) : (
                     <Link

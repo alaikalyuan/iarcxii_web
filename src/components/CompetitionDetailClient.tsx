@@ -11,7 +11,8 @@ import { getArenaTrack, getArenaTracks } from "@/data/arenaTracks";
 import DecorativeBackground from "./DecorativeBackground";
 import { useLanguage } from "@/context/LanguageContext";
 import TrackViewerModal from "./TrackViewerModal";
-import { TRACK_REGISTRATION_DEADLINES } from "@/data/registrationDeadlines";
+import { CLOSED_TRACK_IDS, TRACK_REGISTRATION_DEADLINES } from "@/data/registrationDeadlines";
+import { getGuidebookById } from "@/data/guidebooks";
 import { useDeadline } from "@/lib/useDeadline";
 
 interface CompetitionDetailClientProps {
@@ -79,11 +80,14 @@ export default function CompetitionDetailClient({
   const currentTrack =
     division.tracks.find((trk) => trk.id === trackId) || division.tracks[0];
   const categories = currentTrack.categories;
-  const registrationClosed = useDeadline(TRACK_REGISTRATION_DEADLINES[currentTrack.id]).expired;
+  const deadline = useDeadline(TRACK_REGISTRATION_DEADLINES[currentTrack.id]);
+  const registrationClosed = CLOSED_TRACK_IDS.has(currentTrack.id) || deadline.expired;
 
   const [activeCategoryId, setActiveCategoryId] = useState(categories[0]?.id);
   const category: CategoryCard =
     categories.find((c) => c.id === activeCategoryId) || categories[0];
+
+  const guidebookAvailable = Boolean(getGuidebookById(category.guidebookDocId));
 
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -180,6 +184,8 @@ export default function CompetitionDetailClient({
 
   const secondaryButton =
     "inline-flex min-h-[44px] items-center justify-center rounded-md border border-navy-600 bg-navy-900 px-4 py-2.5 text-sm font-semibold text-text-main transition-colors hover:border-gold-400 hover:text-gold-400 active:bg-navy-800";
+  const disabledButton =
+    "inline-flex min-h-[44px] cursor-not-allowed items-center justify-center rounded-md border border-navy-600 bg-navy-800 px-4 py-2.5 text-sm font-bold text-text-dim";
   const primaryButton =
     "inline-flex min-h-[44px] items-center justify-center rounded-md bg-gold-500 px-4 py-2.5 text-sm font-bold text-navy-950 transition-colors hover:bg-gold-400 active:bg-gold-600";
 
@@ -213,6 +219,20 @@ export default function CompetitionDetailClient({
             {division.description}
           </p>
         </header>
+
+        {registrationClosed && currentTrack.id === "plc" && (
+          <div
+            role="status"
+            className="mt-6 rounded-md border border-gold-500/40 bg-navy-800 p-5"
+          >
+            <h2 className="text-base font-bold text-gold-400">
+              {t.announcement.plcClosedTitle}
+            </h2>
+            <p className="mt-1.5 text-sm leading-relaxed text-text-soft">
+              {t.announcement.plcClosedBody}
+            </p>
+          </div>
+        )}
 
         {/* Track picker: only divisions with more than one track (Automation Challenge) */}
         {division.tracks.length > 1 && (
@@ -306,11 +326,7 @@ export default function CompetitionDetailClient({
 
               <div className="flex flex-col gap-2.5">
                 {registrationClosed ? (
-                  <button
-                    type="button"
-                    disabled
-                    className="inline-flex min-h-[44px] cursor-not-allowed items-center justify-center rounded-md border border-navy-600 bg-navy-800 px-4 py-2.5 text-sm font-bold text-text-dim"
-                  >
+                  <button type="button" disabled className={disabledButton}>
                     {t.announcement.registrationClosed}
                   </button>
                 ) : (
@@ -323,13 +339,19 @@ export default function CompetitionDetailClient({
                     {t.nav.registerNow}
                   </a>
                 )}
-                <button
-                  type="button"
-                  onClick={() => openModal(category.guidebookDocId)}
-                  className={secondaryButton}
-                >
-                  {tr("Buka Guidebook", "Open Guidebook")}
-                </button>
+                {guidebookAvailable ? (
+                  <button
+                    type="button"
+                    onClick={() => openModal(category.guidebookDocId)}
+                    className={secondaryButton}
+                  >
+                    {tr("Buka Guidebook", "Open Guidebook")}
+                  </button>
+                ) : (
+                  <button type="button" disabled className={disabledButton}>
+                    {t.announcement.guidebookUnavailable}
+                  </button>
+                )}
                 <p className="text-xs leading-relaxed text-text-soft">
                   {tr(
                     "Nomor rekening pembayaran tercantum di formulir pendaftaran. Siapkan juga",
@@ -536,19 +558,23 @@ export default function CompetitionDetailClient({
                 </>
               )}
 
-              <p className="mt-5">
-                {tr(
-                  "Aturan lengkap dan mengikat ada di guidebook jenjang ini.",
-                  "The full, binding rules are in this level's guidebook."
-                )}{" "}
-                <button
-                  type="button"
-                  onClick={() => openModal(category.guidebookDocId)}
-                  className="font-semibold text-gold-400 underline underline-offset-2 hover:text-gold-500"
-                >
-                  {tr("Buka Guidebook", "Open Guidebook")}
-                </button>
-              </p>
+              {guidebookAvailable ? (
+                <p className="mt-5">
+                  {tr(
+                    "Aturan lengkap dan mengikat ada di guidebook jenjang ini.",
+                    "The full, binding rules are in this level's guidebook."
+                  )}{" "}
+                  <button
+                    type="button"
+                    onClick={() => openModal(category.guidebookDocId)}
+                    className="font-semibold text-gold-400 underline underline-offset-2 hover:text-gold-500"
+                  >
+                    {tr("Buka Guidebook", "Open Guidebook")}
+                  </button>
+                </p>
+              ) : (
+                <p className="mt-5 text-text-dim">{t.announcement.guidebookClosedNote}</p>
+              )}
             </InfoSection>
           </div>
         </div>

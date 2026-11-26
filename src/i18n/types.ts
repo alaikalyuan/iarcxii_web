@@ -168,6 +168,10 @@ export interface AnnouncementTranslations {
   daysUnit: string;
   dismiss: string;
   registrationClosed: string;
+  plcClosedTitle: string;
+  plcClosedBody: string;
+  guidebookUnavailable: string;
+  guidebookClosedNote: string;
 }
 
 export interface TranslationDictionary {

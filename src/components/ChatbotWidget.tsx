@@ -9,6 +9,7 @@ import { ChatMessage, ChatApiResponse } from "@/types/chat";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { useLanguage } from "@/context/LanguageContext";
+import { getGuidebookById } from "@/data/guidebooks";
 
 export default function ChatbotWidget() {
   const { language, t } = useLanguage();
@@ -333,7 +334,15 @@ export default function ChatbotWidget() {
                             </span>
                           </p>
                           <div className="flex flex-wrap gap-1.5 pt-0.5">
-                            {msg.citations.map((c, i) => (
+                            {msg.citations.map((c, i) =>
+                              !getGuidebookById(c.guidebookId) ? (
+                                <span
+                                  key={i}
+                                  className="inline-flex items-center gap-1 rounded bg-navy-800 px-2 py-0.5 text-[10px] font-medium text-text-dim border border-navy-700"
+                                >
+                                  {c.title} ({t.announcement.guidebookUnavailable})
+                                </span>
+                              ) : (
                               <button
                                 key={i}
                                 type="button"
@@ -352,7 +361,8 @@ export default function ChatbotWidget() {
                                     : `(p. ${c.pageNumber})`}
                                 </span>
                               </button>
-                            ))}
+                              )
+                            )}
                           </div>
                         </div>
                       )}
