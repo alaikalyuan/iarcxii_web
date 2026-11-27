@@ -515,7 +515,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
       {
         name: "Pendaftaran Tim",
         date: "25 Sep - 13 Des 2026",
-        description: "PLC: Batch 1 25 Sep - 18 Okt, Batch 2 19 Okt - 15 Nov, Batch 3 16 Nov - 13 Des. Microcontroller (IoT): 25 Sep - 16 Okt, 17 Okt - 7 Nov, 8 - 27 Nov",
+        description: "PLC: Batch 1 25 Sep - 18 Okt, Batch 2 19 Okt - 15 Nov, Batch 3 16 Nov - 13 Des. Microcontroller (IoT): 25 Sep - 16 Okt, 17 Okt - 7 Nov, 8 - 28 Nov",
       },
       {
         name: "Proposal IoT & Penyisihan PLC",

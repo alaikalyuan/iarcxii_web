@@ -77,7 +77,7 @@ export const TIMELINE_TRACKS: TimelineTrack[] = [
       {
         date: "8 Nov - 13 Des 2026",
         title: "Pendaftaran Gelombang 3 (Batch 3)",
-        description: "Batas akhir registrasi IoT 27 Nov 2026; pendaftaran KTI Vortex dibuka hingga 13 Des 2026.",
+        description: "Batas akhir registrasi IoT 28 Nov 2026, pukul 24.00 WIB; pendaftaran KTI Vortex dibuka hingga 13 Des 2026.",
         status: "active",
       },
       {
@@ -184,7 +184,7 @@ export const TIMELINE_TRACKS_EN: TimelineTrack[] = [
       {
         date: "Nov 8 - Dec 13, 2026",
         title: "Registration Batch 3 (Late Entry)",
-        description: "IoT registration closes Nov 27, 2026; KTI Vortex registration stays open until Dec 13, 2026.",
+        description: "IoT registration closes Nov 28, 2026 at 24:00 WIB; KTI Vortex registration stays open until Dec 13, 2026.",
         status: "active",
       },
       {

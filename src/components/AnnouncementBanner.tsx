@@ -5,9 +5,13 @@ import Link from "next/link";
 import { X } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useDeadline } from "@/lib/useDeadline";
-import { CLOSED_TRACK_IDS, PLC_REGISTRATION_DEADLINE } from "@/data/registrationDeadlines";
+import { CLOSED_TRACK_IDS, IOT_REGISTRATION_DEADLINE } from "@/data/registrationDeadlines";
 
-const DISMISS_KEY = `iarc-announcement-dismissed:plc:${PLC_REGISTRATION_DEADLINE}`;
+const TRACK_ID = "iot";
+const DEADLINE = IOT_REGISTRATION_DEADLINE;
+const TRACK_HREF = "/competition/automation-challenge/iot";
+
+const DISMISS_KEY = `iarc-announcement-dismissed:${TRACK_ID}:${DEADLINE}`;
 const HEIGHT_VAR = "--announce-h";
 
 const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -17,9 +21,9 @@ const pad = (n: number) => String(n).padStart(2, "0");
 export default function AnnouncementBanner() {
   const { t } = useLanguage();
   const a = t.announcement;
-  const deadline = useDeadline(PLC_REGISTRATION_DEADLINE);
+  const deadline = useDeadline(DEADLINE);
   const { mounted, days, hours, minutes, seconds } = deadline;
-  const expired = CLOSED_TRACK_IDS.has("plc") || deadline.expired;
+  const expired = CLOSED_TRACK_IDS.has(TRACK_ID) || deadline.expired;
   const [dismissed, setDismissed] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -67,31 +71,31 @@ export default function AnnouncementBanner() {
     <div
       ref={ref}
       role="region"
-      aria-label={a.plcCountdownLabel}
+      aria-label={a.countdownLabel}
       className="border-y border-gold-500/40 bg-navy-800"
     >
       <div className="mx-auto flex max-w-7xl items-center gap-2 px-4 py-1.5 sm:px-6 lg:px-8">
         {expired ? (
-          <p className="flex-1 py-1.5 text-sm text-text-soft">{a.plcClosedText}</p>
+          <p className="flex-1 py-1.5 text-sm text-text-soft">{a.closedText}</p>
         ) : (
           <div className="flex flex-1 flex-wrap items-baseline gap-x-3 gap-y-0.5 py-1">
             <p className="text-sm text-text-main">
-              {a.plcCountdownLabel}{" "}
+              {a.countdownLabel}{" "}
               <span className="whitespace-nowrap font-mono font-bold tabular-nums text-gold-400">
                 {dayPart}
                 {clock}
               </span>
             </p>
             <p className="text-xs text-text-soft">
-              {a.plcDeadlineText}
+              {a.deadlineText}
               <span aria-hidden="true" className="px-1.5 text-text-dim">
                 ·
               </span>
               <Link
-                href="/competition/automation-challenge/plc"
+                href={TRACK_HREF}
                 className="font-semibold text-gold-400 underline underline-offset-2 transition-colors hover:text-gold-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400"
               >
-                {a.plcLink}
+                {a.trackLink}
               </Link>
             </p>
           </div>

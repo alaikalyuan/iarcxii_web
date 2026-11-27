@@ -160,10 +160,10 @@ export interface ChatbotTranslations {
 }
 
 export interface AnnouncementTranslations {
-  plcCountdownLabel: string;
-  plcDeadlineText: string;
-  plcClosedText: string;
-  plcLink: string;
+  countdownLabel: string;
+  deadlineText: string;
+  closedText: string;
+  trackLink: string;
   dayUnit: string;
   daysUnit: string;
   dismiss: string;

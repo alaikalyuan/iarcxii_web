@@ -4,6 +4,7 @@ import React from "react";
 import { siteConfig } from "@/data/siteConfig";
 import { usePdfModal } from "@/context/PdfModalContext";
 import CountdownTimer from "./CountdownTimer";
+import { IOT_REGISTRATION_DEADLINE } from "@/data/registrationDeadlines";
 import DecorativeBackground from "./DecorativeBackground";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -96,7 +97,7 @@ export default function RegistrationFlowSection() {
           {/* Batch 3 closes on different days per track; PLC has its own banner deadline */}
           <div className="flex w-full max-w-md flex-col gap-3">
             <CountdownTimer
-              targetDate="2026-11-27T23:59:59+07:00"
+              targetDate={IOT_REGISTRATION_DEADLINE}
               batchName={`${batch3}, Microcontroller (IoT)`}
             />
             <CountdownTimer
