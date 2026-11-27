@@ -1018,6 +1018,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "1 hingga 3 siswa aktif dari sekolah yang sama",
             guidebookDocId: "kti-sma",
             registrationUrl: "https://forms.gle/3REUFKJfkaCFGaBd9",
+            submissionUrl: "https://forms.gle/9DPVFK68XSKY8Bqw7",
             fees: {
               batch1: "Rp 50.000",
               batch2: "Rp 75.000",
@@ -1075,6 +1076,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "1 hingga 3 mahasiswa aktif (D3/D4/S1) dari universitas yang sama",
             guidebookDocId: "kti-mahasiswa",
             registrationUrl: "https://forms.gle/3REUFKJfkaCFGaBd9",
+            submissionUrl: "https://forms.gle/9DPVFK68XSKY8Bqw7",
             fees: {
               batch1: "Rp 90.000 - 100.000",
               batch2: "Rp 90.000 - 100.000",
@@ -1132,6 +1134,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "1 hingga 3 mahasiswa aktif (D3/D4/S1) dari universitas yang sama",
             guidebookDocId: "kti-mahasiswa",
             registrationUrl: "https://forms.gle/3REUFKJfkaCFGaBd9",
+            submissionUrl: "https://forms.gle/9DPVFK68XSKY8Bqw7",
             fees: {
               batch1: "Rp 75.000",
               batch2: "Rp 90.000",

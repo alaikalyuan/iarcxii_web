@@ -339,6 +339,16 @@ export default function CompetitionDetailClient({
                     {t.nav.registerNow}
                   </a>
                 )}
+                {category.submissionUrl && (
+                  <a
+                    href={category.submissionUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={secondaryButton}
+                  >
+                    {tr("Kumpulkan Naskah", "Submit Paper")}
+                  </a>
+                )}
                 {guidebookAvailable ? (
                   <button
                     type="button"
@@ -576,6 +586,22 @@ export default function CompetitionDetailClient({
                 <p className="mt-5 text-text-dim">{t.announcement.guidebookClosedNote}</p>
               )}
             </InfoSection>
+
+            {category.submissionUrl && (
+              <InfoSection title={tr("Pengumpulan", "Submission")}>
+                <p>
+                  {tr("Naskah dikumpulkan di sini:", "Papers can be submitted here:")}{" "}
+                  <a
+                    href={category.submissionUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-gold-400 underline underline-offset-2 hover:text-gold-500"
+                  >
+                    {tr("Kumpulkan Naskah", "Submit Paper")}
+                  </a>
+                </p>
+              </InfoSection>
+            )}
           </div>
         </div>
 

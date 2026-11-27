@@ -25,6 +25,8 @@ export interface CategoryCard {
   teamRequirement: string;
   guidebookDocId: string;
   registrationUrl: string;
+  /** Form for uploading the paper/proposal, when the category collects one online */
+  submissionUrl?: string;
   fees: {
     batch1: string;
     batch2: string;
