@@ -768,7 +768,7 @@ export function buildCompetitionsEn(base: CompetitionDivision[]): CompetitionDiv
       { criterion: "Structure, Grammar & Formatting", weight: "20 Points", note: "Compliance with academic writing conventions and presentation cleanliness." },
     ],
     stages: [
-      { name: "Team Registration", date: "Sep - Nov 2026", description: "Official team registration and participant portal access" },
+      { name: "Team Registration", date: "Sep 25 - Dec 13, 2026", description: "Batch 1: Sep 25 - Oct 16, Batch 2: Oct 17 - Nov 7, Batch 3: Nov 8 - Dec 13" },
       { name: "Manuscript Submission Deadline", date: "Dec 11, 2026", description: "Final deadline for uploading complete scientific paper documents" },
       { name: "Finalist Announcement", date: "Dec 16, 2026", description: "Publication of top selected papers qualifying for oral defense" },
       { name: "Final Defense Presentation", date: "Jan 9 - 10, 2027", description: "Presentation and defense before expert jury panel at ITS campus" },

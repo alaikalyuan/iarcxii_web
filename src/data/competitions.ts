@@ -1192,7 +1192,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
       { criterion: "Sistematika, Tata Bahasa & Format Penulisan", weight: "20 Poin", note: "Kesesuaian dengan pedoman tata tulis ilmiah dan kerapian penyusunan naskah" },
     ],
     stages: [
-      { name: "Pendaftaran Tim", date: "Sep - Nov 2026", description: "Pendaftaran resmi tim dan registrasi akun peserta" },
+      { name: "Pendaftaran Tim", date: "25 Sep - 13 Des 2026", description: "Batch 1: 25 Sep - 16 Okt, Batch 2: 17 Okt - 7 Nov, Batch 3: 8 Nov - 13 Des" },
       { name: "Pengumpulan Naskah (Deadline)", date: "11 Des 2026", description: "Batas akhir pengunggahan dokumen karya tulis ilmiah lengkap" },
       { name: "Pengumuman Finalis Top Karya", date: "16 Des 2026", description: "Pengumuman karya terbaik yang berhak mempresentasikan paper" },
       { name: "Sidang Presentasi Final", date: "9 - 10 Jan 2027", description: "Presentasi dan sesi tanya jawab di depan dewan juri ahli di kampus ITS" },

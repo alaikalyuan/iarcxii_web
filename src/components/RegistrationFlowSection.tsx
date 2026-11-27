@@ -97,11 +97,11 @@ export default function RegistrationFlowSection() {
           <div className="flex w-full max-w-md flex-col gap-3">
             <CountdownTimer
               targetDate="2026-11-27T23:59:59+07:00"
-              batchName={`${batch3}, Microcontroller (IoT) & Vortex`}
+              batchName={`${batch3}, Microcontroller (IoT)`}
             />
             <CountdownTimer
               targetDate="2026-12-13T23:59:59+07:00"
-              batchName={`${batch3}, Smart Robotics & Energy Treasure`}
+              batchName={`${batch3}, Smart Robotics, Energy Treasure & Vortex`}
             />
           </div>
         </div>
