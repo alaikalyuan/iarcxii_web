@@ -205,8 +205,8 @@ export const idTranslations: TranslationDictionary = {
   },
   announcement: {
     countdownLabel: "Pendaftaran IoT ditutup dalam",
-    deadlineText: "Sabtu, 28 Nov, 24.00 WIB",
-    closedText: "Pendaftaran IoT sudah ditutup pada Sabtu, 28 Nov, pukul 24.00 WIB.",
+    deadlineText: "Jumat, 4 Des, 24.00 WIB",
+    closedText: "Pendaftaran IoT sudah ditutup pada Jumat, 4 Des, pukul 24.00 WIB.",
     trackLink: "Lihat jalur IoT",
     dayUnit: "hari",
     daysUnit: "hari",

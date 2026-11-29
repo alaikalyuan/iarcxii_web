@@ -17,7 +17,7 @@ LINIMASA RESMI (TIMELINE):
 - Jalur 1: Automation Challenge (Microcontroller IoT) & KTI Vortex
   * Pendaftaran Batch 1: 25 Sep - 16 Okt 2026
   * Pendaftaran Batch 2: 17 Okt - 7 Nov 2026
-  * Pendaftaran Batch 3: 8 Nov - 28 Nov 2026 pukul 24.00 WIB (Microcontroller IoT); KTI Vortex: 8 Nov - 13 Des 2026
+  * Pendaftaran Batch 3: 8 Nov - 4 Des 2026 pukul 24.00 WIB (Microcontroller IoT); KTI Vortex: 8 Nov - 13 Des 2026
   * BATAS PENGUMPULAN PROPOSAL & VIDEO/NASKAH: 11 Desember 2026 (berlaku untuk semua jenjang SD, SMP, SMA, Mahasiswa, College)
   * Pengumuman Finalis (Top 5 / Top 10): 16 Desember 2026
   * Technical Meeting Babak Final: 18 Desember 2026

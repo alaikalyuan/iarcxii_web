@@ -17,7 +17,7 @@ export function buildCompetitionsEn(base: CompetitionDivision[]): CompetitionDiv
       {
         name: "Team Registration",
         date: "Sep 25 - Dec 13, 2026",
-        description: "PLC batches: Sep 25 - Oct 18, Oct 19 - Nov 15, Nov 16 - Dec 13. Microcontroller (IoT) batches: Sep 25 - Oct 16, Oct 17 - Nov 7, Nov 8 - Nov 28",
+        description: "PLC batches: Sep 25 - Oct 18, Oct 19 - Nov 15, Nov 16 - Dec 13. Microcontroller (IoT) batches: Sep 25 - Oct 16, Oct 17 - Nov 7, Nov 8 - Dec 4",
       },
       {
         name: "IoT Proposal & PLC Preliminary",

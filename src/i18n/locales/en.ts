@@ -205,8 +205,8 @@ export const enTranslations: TranslationDictionary = {
   },
   announcement: {
     countdownLabel: "IoT registration closes in",
-    deadlineText: "Sat, 28 Nov, 24:00 WIB",
-    closedText: "IoT registration closed on Sat, 28 Nov at 24:00 WIB.",
+    deadlineText: "Fri, 4 Dec, 24:00 WIB",
+    closedText: "IoT registration closed on Fri, 4 Dec at 24:00 WIB.",
     trackLink: "See IoT track",
     dayUnit: "day",
     daysUnit: "days",
