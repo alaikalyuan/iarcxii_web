@@ -126,7 +126,7 @@ const GUIDEBOOKS = [
     division: "KTI Vortex",
     track: "Idea & Innovation Challenge",
     level: "SMA/SMK",
-    driveFileId: "1d61pRSlnBKvPNFTA9ymIA3UpQmHzIent",
+    driveFileId: "16n7sPzSDxtp_LCeXxNlaYaioJx3hkg88",
   },
   {
     id: "kti-mahasiswa",
@@ -134,7 +134,7 @@ const GUIDEBOOKS = [
     division: "KTI Vortex",
     track: "Idea & Innovation Challenge",
     level: "Mahasiswa",
-    driveFileId: "1DWBk4L6oLwpO3goD5nOxOE9VKrrWx8BC",
+    driveFileId: "1pdKWAxb6Fm8MYqv2vvRSPhdtfaonAvP0",
   },
 ];
 
