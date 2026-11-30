@@ -1021,6 +1021,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             guidebookDocId: "kti-sma",
             registrationUrl: "https://forms.gle/3REUFKJfkaCFGaBd9",
             submissionUrl: "https://forms.gle/9DPVFK68XSKY8Bqw7",
+            resourcesUrl: "https://drive.google.com/drive/folders/1dFc1Y-Q_LPpOHOMwFfSP5-mOP1bj8RFT",
             fees: {
               batch1: "Rp 50.000",
               batch2: "Rp 75.000",
@@ -1079,6 +1080,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             guidebookDocId: "kti-mahasiswa",
             registrationUrl: "https://forms.gle/3REUFKJfkaCFGaBd9",
             submissionUrl: "https://forms.gle/9DPVFK68XSKY8Bqw7",
+            resourcesUrl: "https://drive.google.com/drive/folders/1dFc1Y-Q_LPpOHOMwFfSP5-mOP1bj8RFT",
             fees: {
               batch1: "Rp 90.000 - 100.000",
               batch2: "Rp 90.000 - 100.000",
@@ -1137,6 +1139,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             guidebookDocId: "kti-mahasiswa",
             registrationUrl: "https://forms.gle/3REUFKJfkaCFGaBd9",
             submissionUrl: "https://forms.gle/9DPVFK68XSKY8Bqw7",
+            resourcesUrl: "https://drive.google.com/drive/folders/1dFc1Y-Q_LPpOHOMwFfSP5-mOP1bj8RFT",
             fees: {
               batch1: "Rp 75.000",
               batch2: "Rp 90.000",

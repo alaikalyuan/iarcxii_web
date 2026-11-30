@@ -635,9 +635,32 @@ export default function CompetitionDetailClient({
               )}
             </InfoSection>
 
-            {category.submissionUrl && (
-              <InfoSection title={tr("Pengumpulan", "Submission")}>
-                <p>
+            {(category.submissionUrl || category.resourcesUrl) && (
+              <InfoSection
+                title={
+                  category.resourcesUrl
+                    ? tr("Penulisan & Pengumpulan", "Writing & Submission")
+                    : tr("Pengumpulan", "Submission")
+                }
+              >
+                {category.resourcesUrl && (
+                  <p>
+                    {tr(
+                      "Logo dan bahan pendukung penulisan:",
+                      "Logos and other writing materials:"
+                    )}{" "}
+                    <a
+                      href={category.resourcesUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-gold-400 underline underline-offset-2 hover:text-gold-500"
+                    >
+                      {tr("Buka folder bahan", "Open materials folder")}
+                    </a>
+                  </p>
+                )}
+                {category.submissionUrl && (
+                <p className={category.resourcesUrl ? "mt-3" : undefined}>
                   {tr("Naskah dikumpulkan di sini:", "Papers can be submitted here:")}{" "}
                   <a
                     href={category.submissionUrl}
@@ -648,6 +671,7 @@ export default function CompetitionDetailClient({
                     {tr("Kumpulkan Naskah", "Submit Paper")}
                   </a>
                 </p>
+                )}
               </InfoSection>
             )}
           </div>

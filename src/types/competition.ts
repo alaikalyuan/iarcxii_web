@@ -27,6 +27,8 @@ export interface CategoryCard {
   registrationUrl: string;
   /** Form for uploading the paper/proposal, when the category collects one online */
   submissionUrl?: string;
+  /** Drive folder of writing materials (logos, templates); must be shared as "Anyone with the link" */
+  resourcesUrl?: string;
   /** Google Drive file ID of a tutorial video; the file must be shared as "Anyone with the link" */
   tutorialVideoDriveId?: string;
   /** Web app where this level programs its robot with Blockly */
