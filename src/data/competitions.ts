@@ -568,6 +568,8 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "Maksimal 2 siswa SD ditambah 1 pendamping (opsional)",
             guidebookDocId: "sr-sd",
             registrationUrl: "https://forms.gle/nif2YqbEb7fc2rQG7",
+            tutorialVideoDriveId: "1El9xOx8mKHnsgJjAbGkD8C84AdWualqF",
+            blocklyAppUrl: "https://ismarintan98.github.io/LF_ITS-Share/",
             fees: {
               batch1: "Rp 95.000",
               batch2: "Rp 135.000",

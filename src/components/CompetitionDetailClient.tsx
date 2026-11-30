@@ -362,6 +362,16 @@ export default function CompetitionDetailClient({
                     {t.announcement.guidebookUnavailable}
                   </button>
                 )}
+                {category.blocklyAppUrl && (
+                  <a
+                    href={category.blocklyAppUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={secondaryButton}
+                  >
+                    {tr("Buka LF Blockly", "Open LF Blockly")}
+                  </a>
+                )}
                 <p className="text-xs leading-relaxed text-text-soft">
                   {tr(
                     "Nomor rekening pembayaran tercantum di formulir pendaftaran. Siapkan juga",
@@ -417,6 +427,44 @@ export default function CompetitionDetailClient({
                 ))}
               </dl>
             </InfoSection>
+
+            {category.tutorialVideoDriveId && (
+              <InfoSection title={tr("Tutorial", "Tutorial")}>
+                <p>
+                  {tr(
+                    "Cara memprogram robot dengan Blockly di Web App LF ITS.",
+                    "How to program the robot with Blockly in the LF ITS Web App."
+                  )}
+                </p>
+                <div className="mt-4 aspect-video overflow-hidden rounded-md border border-navy-700 bg-navy-900">
+                  <iframe
+                    key={category.tutorialVideoDriveId}
+                    src={`https://drive.google.com/file/d/${category.tutorialVideoDriveId}/preview`}
+                    title={tr(
+                      "Video tutorial Blockly untuk robot SD",
+                      "Blockly tutorial video for the elementary robot"
+                    )}
+                    width={1280}
+                    height={720}
+                    allow="autoplay; fullscreen"
+                    allowFullScreen
+                    loading="lazy"
+                    className="h-full w-full"
+                  />
+                </div>
+                <p className="mt-3">
+                  {tr("Video tidak muncul?", "Video not loading?")}{" "}
+                  <a
+                    href={`https://drive.google.com/file/d/${category.tutorialVideoDriveId}/view`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-gold-400 underline underline-offset-2 hover:text-gold-500"
+                  >
+                    {tr("Buka di Google Drive", "Open it in Google Drive")}
+                  </a>
+                </p>
+              </InfoSection>
+            )}
 
             {arena && (
               <InfoSection title={tr("Track", "Track")}>
