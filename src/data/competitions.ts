@@ -36,6 +36,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "Maksimal 3 siswa (boleh lintas sekolah) ditambah 1 guru pembimbing",
             guidebookDocId: "ac-iot-sd",
             registrationUrl: "https://forms.gle/fagcFFRvJ7xBviiV7",
+            submissionUrl: "https://its.id/m/PENGUMPULANBABAKPENYISIHANAUTOMATIONCHALLENGE",
             fees: {
               batch1: "Rp 125.000",
               batch2: "Rp 145.000",
@@ -113,6 +114,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "Maksimal 3 siswa (boleh lintas sekolah) ditambah 1 guru pembimbing",
             guidebookDocId: "ac-iot-smp",
             registrationUrl: "https://forms.gle/fagcFFRvJ7xBviiV7",
+            submissionUrl: "https://its.id/m/PENGUMPULANBABAKPENYISIHANAUTOMATIONCHALLENGE",
             fees: {
               batch1: "Rp 145.000",
               batch2: "Rp 175.000",
@@ -185,6 +187,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "Maksimal 3 siswa (boleh lintas sekolah) ditambah 1 guru pembimbing",
             guidebookDocId: "ac-iot-sma",
             registrationUrl: "https://forms.gle/fagcFFRvJ7xBviiV7",
+            submissionUrl: "https://its.id/m/PENGUMPULANBABAKPENYISIHANAUTOMATIONCHALLENGE",
             fees: {
               batch1: "Rp 150.000",
               batch2: "Rp 185.000",
@@ -247,6 +250,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "Maksimal 3 mahasiswa aktif (D3/D4/S1) dari kampus yang sama ditambah 1 dosen pembimbing",
             guidebookDocId: "ac-iot-mahasiswa",
             registrationUrl: "https://forms.gle/fagcFFRvJ7xBviiV7",
+            submissionUrl: "https://its.id/m/PENGUMPULANBABAKPENYISIHANAUTOMATIONCHALLENGE",
             fees: {
               batch1: "Rp 165.000",
               batch2: "Rp 195.000",
@@ -309,6 +313,7 @@ export const COMPETITIONS: CompetitionDivision[] = [
             teamRequirement: "Maximum 3 undergraduate students from the same university + 1 advisor",
             guidebookDocId: "ac-iot-college",
             registrationUrl: "https://forms.gle/fagcFFRvJ7xBviiV7",
+            submissionUrl: "https://its.id/m/PENGUMPULANBABAKPENYISIHANAUTOMATIONCHALLENGE",
             fees: {
               batch1: "IDR 165.000",
               batch2: "IDR 195.000",

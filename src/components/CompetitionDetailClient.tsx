@@ -131,6 +131,9 @@ export default function CompetitionDetailClient({
 
   // Vortex is a paper competition: its spec lines are submission terms, not hardware or software
   const isPaperCompetition = division.slug === "vortex";
+  const submitLabel = isPaperCompetition
+    ? tr("Kumpulkan Naskah", "Submit Paper")
+    : tr("Kumpulkan Proposal & Video", "Submit Proposal & Video");
   const specGroups = (
     isPaperCompetition
       ? [
@@ -346,7 +349,7 @@ export default function CompetitionDetailClient({
                     rel="noopener noreferrer"
                     className={secondaryButton}
                   >
-                    {tr("Kumpulkan Naskah", "Submit Paper")}
+                    {submitLabel}
                   </a>
                 )}
                 {guidebookAvailable ? (
@@ -661,14 +664,16 @@ export default function CompetitionDetailClient({
                 )}
                 {category.submissionUrl && (
                 <p className={category.resourcesUrl ? "mt-3" : undefined}>
-                  {tr("Naskah dikumpulkan di sini:", "Papers can be submitted here:")}{" "}
+                  {isPaperCompetition
+                    ? tr("Naskah dikumpulkan di sini:", "Papers can be submitted here:")
+                    : tr("Proposal dan video dikumpulkan di sini:", "Proposals and videos can be submitted here:")}{" "}
                   <a
                     href={category.submissionUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-semibold text-gold-400 underline underline-offset-2 hover:text-gold-500"
                   >
-                    {tr("Kumpulkan Naskah", "Submit Paper")}
+                    {submitLabel}
                   </a>
                 </p>
                 )}
