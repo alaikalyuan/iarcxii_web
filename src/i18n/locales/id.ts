@@ -54,21 +54,18 @@ export const idTranslations: TranslationDictionary = {
         "Trophy & Plakat Juara Resmi ITS",
         "Sertifikat Juara Berpredikat Resmi",
         "Merchandise Eksklusif IARC XII",
-        "Akses Gratis Mentoring & Open Training",
       ],
       second: [
         "Uang Tunai Pembinaan",
         "Trophy & Plakat Penghargaan",
         "Sertifikat Juara Berpredikat Resmi",
         "Merchandise Eksklusif IARC XII",
-        "Akses Gratis Mentoring & Open Training",
       ],
       third: [
         "Uang Tunai Pembinaan",
         "Trophy & Plakat Penghargaan",
         "Sertifikat Juara Berpredikat Resmi",
         "Merchandise Eksklusif IARC XII",
-        "Akses Gratis Mentoring & Open Training",
       ],
       all: [
         "E-Sertifikat Kepesertaan Nasional/Internasional",

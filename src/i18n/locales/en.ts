@@ -54,21 +54,18 @@ export const enTranslations: TranslationDictionary = {
         "Official ITS Champion Trophy & Plaque",
         "Official Certified Winner Certificate",
         "Exclusive IARC XII Merchandise",
-        "Free Mentoring & Open Training Access",
       ],
       second: [
         "Cash Coaching Prize",
         "Honorary Trophy & Plaque",
         "Official Certified Winner Certificate",
         "Exclusive IARC XII Merchandise",
-        "Free Mentoring & Open Training Access",
       ],
       third: [
         "Cash Coaching Prize",
         "Honorary Trophy & Plaque",
         "Official Certified Winner Certificate",
         "Exclusive IARC XII Merchandise",
-        "Free Mentoring & Open Training Access",
       ],
       all: [
         "National / International E-Certificate",

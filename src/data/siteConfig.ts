@@ -112,7 +112,6 @@ export const PRIZE_DATA: PrizeItem[] = [
       "Trophy & Plakat Juara Resmi ITS",
       "Sertifikat Juara Berpredikat Resmi",
       "Merchandise Eksklusif IARC XII",
-      "Akses Gratis Mentoring & Open Training",
     ],
   },
   {
@@ -123,7 +122,6 @@ export const PRIZE_DATA: PrizeItem[] = [
       "Trophy & Plakat Penghargaan",
       "Sertifikat Juara Berpredikat Resmi",
       "Merchandise Eksklusif IARC XII",
-      "Akses Gratis Mentoring & Open Training",
     ],
   },
   {
@@ -134,7 +132,6 @@ export const PRIZE_DATA: PrizeItem[] = [
       "Trophy & Plakat Penghargaan",
       "Sertifikat Juara Berpredikat Resmi",
       "Merchandise Eksklusif IARC XII",
-      "Akses Gratis Mentoring & Open Training",
     ],
   },
   {
@@ -157,7 +154,6 @@ export const PRIZE_DATA_EN: PrizeItem[] = [
       "Official ITS Champion Trophy & Plaque",
       "Official Certified Winner Certificate",
       "Exclusive IARC XII Merchandise",
-      "Free Mentoring & Open Training Access",
     ],
   },
   {
@@ -168,7 +164,6 @@ export const PRIZE_DATA_EN: PrizeItem[] = [
       "Honorary Trophy & Plaque",
       "Official Certified Winner Certificate",
       "Exclusive IARC XII Merchandise",
-      "Free Mentoring & Open Training Access",
     ],
   },
   {
@@ -179,7 +174,6 @@ export const PRIZE_DATA_EN: PrizeItem[] = [
       "Honorary Trophy & Plaque",
       "Official Certified Winner Certificate",
       "Exclusive IARC XII Merchandise",
-      "Free Mentoring & Open Training Access",
     ],
   },
   {
